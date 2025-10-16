@@ -1,0 +1,1 @@
+AI Meeting Summarizer — A smart tool that transcribes meeting audio using OpenAI Whisper and generates concise summaries with key decisions and action items using GPT. Built with Python and Gradio for a simple and interactive web interface.
